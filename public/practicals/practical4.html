@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 4 - Arithmetic Operations</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <main class="practical-page">
+        <div class="practical-content">
+            <h2 class="practical-title">Practical 4: Write a Program to Add, Subtract, Multiply, and Divide Two Numbers</h2>
+            
+            <!-- <div class="description-section">
+                <h3>Problem Statement</h3>
+                <p>Write a C++ program that takes two numbers as input and performs basic arithmetic operations: addition, subtraction, multiplication, and division using arithmetic operators.</p>
+            </div> -->
+            
+            <div class="code-section">
+                <h3>Program</h3>
+                <div class="code-container">
+                    <pre>#include &lt;iostream&gt;
+using namespace std;
+
+#include <iostream>
+    using namespace std;
+    
+    int main() {
+        cout << "\n\n\n\t\t\t ADD, SUBTRACT, MULTIPLY AND DIVIDE TWO NUMBERS USING ARITHMETIC OPERATORS \n";
+        cout << "\t\t\t===================================================================\n\n\n";
+    
+        int number1, number2, Result;
+        cout << "\t\t\t Enter 1st number : ";
+        cin >> number1;
+        cout << "\t\t\t Enter 2nd number : ";
+        cin >> number2;
+        cout << "\n\n\n\t\t\t--------------x---------------x---------------\n\n";
+        Result = number1 + number2;
+        cout << "\t\t\t The Result of Number1 + Number2 : " << Result << "\n";
+        Result = number1 - number2;
+        cout << "\t\t\t The Result of Number1 - Number2 : " << Result << "\n";
+        Result = number1 * number2;
+        cout << "\t\t\t The Result of Number1 * Number2 : " << Result << "\n";
+        if (number2 != 0) {
+            Result = number1 / number2;
+            cout << "\t\t\t The Result of Number1 / Number2 : " << Result << "\n";
+        } else {
+            cout << "\t\t\t Cannot divide by zero!\n";
+        }
+        return 0;
+    }
+    
+</pre>
+                </div>
+                <div class="code-section">
+                    <h3>Output</h3>
+                <img src="../output/Pr-4.PNG"  width="500">
+                </div>
+                <div class="code-section">
+                    <h3>Flowchart</h3>
+                <img src="../flowchart/fc-4.png"  width="200">
+                </div>
+            </div>
+            
+            <a href="../index.html" class="btn-back">← Back to Home</a>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Computer Practicals</p>
+    </footer>
+    
+    <script src="../script.js"></script>
+</body>
+</html>
+

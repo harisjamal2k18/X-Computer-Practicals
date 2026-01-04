@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 12 - Sort in Ascending Order</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <main class="practical-page">
+        <div class="practical-content">
+            <h2 class="practical-title">Practical 12: Write a Program to Read 10 Numbers and Sort Them in Ascending Order</h2>
+            
+            <!-- <div class="description-section">
+                <h3>Problem Statement</h3>
+                <p>Write a C++ program that reads 10 numbers from the user, stores them in an array, and sorts them in ascending order (from smallest to largest).</p>
+            </div> -->
+            
+            <div class="code-section">
+                <h3>Program</h3>
+                <div class="code-container">
+                    <pre>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int num[10];
+
+    cout << "\n\n\n\t\t\t ASCENDING SORTING \n";
+    cout << "\t\t\t===================\n";
+
+    cout << "\t\t\t Enter Numbers : \n";
+    for (int i = 0; i < 10; i++) {
+        cout << "\t\t\t Enter number " << i + 1 << ": ";
+        cin >> num[i];
+    }
+    sort(num, num + 10);
+
+    cout << "\n\t\t\t====================\n\n";
+
+cout << "\t\t\t" << num[0] << " " << num[1] << " " << num[2] << " " << num[3] << " " << num[4] << " " << num[5] << " " << num[6] << " " << num[7] << " " << num[8] << " " << num[9] << "\n"; 
+cout << "\n\t\t\t===================\n"; 
+return 0; 
+}
+</pre>
+                </div>
+                <div class="code-section">
+                    <h3>Output</h3>
+                <img src="../output/Pr-12.PNG"  width="500">
+                </div>
+                <div class="code-section">
+                    <h3>Flowchart</h3>
+                <img src="../flowchart/fc-12.png"  width="300">
+                </div>
+            </div>
+            
+            <a href="../index.html" class="btn-back">← Back to Home</a>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Computer Practicals</p>
+    </footer>
+    
+    <script src="../script.js"></script>
+</body>
+</html>
+

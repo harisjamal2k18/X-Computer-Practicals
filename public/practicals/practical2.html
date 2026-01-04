@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 2 - Calculate Total, Percentage, and Grade</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <main class="practical-page">
+        <div class="practical-content">
+            <h2 class="practical-title">Practical 2: Write a Program to Calculate Total, Percentage, and Grade</h2>
+            
+            <!-- <div class="description-section">
+                <h3>Problem Statement</h3>
+                <p>Write a C++ program that takes marks in multiple subjects, calculates the total marks, percentage, and assigns a grade based on the percentage obtained.</p>
+            </div> -->
+            
+            <div class="code-section">
+                <h3>Program</h3>
+                <div class="code-container">
+                    <pre>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout << "\n\n\t\t\tCALCULATE TOTAL, PERCENTAGE AND GRADE \n";
+    cout << "\t\t\t=====================================\n\n";
+   
+ int math, english, urdu, computer, science, total;
+    float percent;
+
+    cout << "\t\t\t Enter Marks for Maths : ";
+    cin >> math;
+    cout << "\t\t\t Enter Marks for English : ";
+    cin >> english;
+    cout << "\t\t\t Enter Marks for Urdu : ";
+    cin >> urdu;
+    cout << "\t\t\t Enter Marks for computer : ";
+    cin >> computer;
+    cout << "\t\t\t Enter Marks for Science : ";
+    cin >> science;
+
+    total = math + english + urdu + computer + science;
+    percent = (float)total * 100 / 500; // Calculate percentage out of 500 total marks
+
+    cout << "\n\n\t\t\t Note: Each Subject carries 100 marks \n\n\n";
+    cout << "\t\t\t The Total is equal to : " << total << "\n";
+    cout << "\t\t\t The Percentage is equal to : " << percent << "%\n\n\n";
+
+    if (percent >= 33 && percent < 40) {
+        cout << "\t\t\t The Grade is equal to E \n\n\n";
+    } else if (percent >= 41 && percent < 50) {
+        cout << "\t\t\t The Grade is equal to D \n\n\n";
+    } else if (percent >= 51 && percent < 60) {
+        cout << "\t\t\t The Grade is equal to C \n\n\n";
+    } else if (percent >= 61 && percent < 70) {
+        cout << "\t\t\t The Grade is equal to B \n\n\n";
+    } else if (percent >= 71 && percent < 80) {
+        cout << "\t\t\t The Grade is equal to A \n\n\n";
+    } else if (percent >= 80 && percent <= 100) {
+        cout << "\t\t\t The Grade is equal to A1 \n\n\n";
+    } else {
+        cout << "\t\t\t Out Of Range \n\n\n";
+    }
+    return 0;
+}
+
+</pre>
+</div>
+<div class="code-section">
+    <h3>Output</h3>
+<img src="../output/Pr-2.PNG"  width="500">
+</div>
+<div class="code-section">
+    <h3>Flowchart</h3>
+<img src="../flowchart/fc-2.png"  width="200">
+</div>
+            
+            <a href="../index.html" class="btn-back">← Back to Home</a>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Computer Practicals</p>
+    </footer>
+    
+    <script src="../script.js"></script>
+</body>
+</html>
+

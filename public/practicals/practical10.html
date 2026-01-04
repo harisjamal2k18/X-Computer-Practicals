@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 10 - Multiples of a Number</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <main class="practical-page">
+        <div class="practical-content">
+            <h2 class="practical-title">Practical 10: Write a Program that Takes a Number and Prints its Multiples up to 10</h2>
+            
+            <!-- <div class="description-section">
+                <h3>Problem Statement</h3>
+                <p>Write a C++ program that takes a number as input and prints its multiples from 1 to 10 (i.e., number × 1, number × 2, ..., number × 10).</p>
+            </div> -->
+            
+            <div class="code-section">
+                <h3>Program</h3>
+                <div class="code-container">
+                    <pre>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int number, i = 0; // i is initialized but then re-initialized in the for loop, which is fine.
+
+    cout << "\n\n\n\t\t\t MULTIPLES OF A NUMBER UPTO 10 \n";
+    cout << "\t\t\t===============================\n";
+
+    cout << "\t\t\t Enter a number: ";
+    cin >> number;
+
+    for (i = 1; i <= 10; i++) {
+        cout << "\n\t\t\t" << number << " x " << i << " = " << number * i << "\n";
+    }
+
+    return 0;
+}
+</pre>
+                </div>
+                <div class="code-section">
+                    <h3>Output</h3>
+                <img src="../output/Pr-10.PNG"  width="500">
+                </div>
+                <div class="code-section">
+                    <h3>Flowchart</h3>
+                <img src="../flowchart/fc-10.png"  width="300">
+                </div>
+            </div>
+            
+            <a href="../index.html" class="btn-back">← Back to Home</a>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Computer Practicals</p>
+    </footer>
+    
+    <script src="../script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 8 - Centimetres to Metres</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <main class="practical-page">
+        <div class="practical-content">
+            <h2 class="practical-title">Practical 8: Write a Program to Input Length in Centimetres and Convert it into Meters and Kilometers</h2>
+            
+            <!-- <div class="description-section">
+                <h3>Problem Statement</h3>
+                <p>Write a C++ program that takes a length value in centimetres and converts it to metres. Note: 1 metre = 100 centimetres.</p>
+            </div> -->
+            
+            <div class="code-section">
+                <h3>Program</h3>
+                <div class="code-container">
+                    <pre>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    float km, meter, cent;
+
+    cout << "\n\n\n\t\t\t CONVERT CENTIMETER INTO METER AND KILOMETER \n";
+    cout << "\t\t\t=============================================\n";
+
+    cout << "\t\t\tEnter the value in centimeter : ";
+    cin >> cent;
+
+    meter = (cent / 100);
+    km = (cent / 100000);
+
+    cout << "\n\n\n\t\t\t The value in meter is: " << meter << "\n\n";
+    cout << "\t\t\t The value in kilometer is: " << km << "\n\n";
+
+    return 0;
+}
+</pre>
+                </div>
+                <div class="code-section">
+                    <h3>Output</h3>
+                <img src="../output/Pr-8.PNG"  width="500">
+                </div>
+                <div class="code-section">
+                    <h3>Flowchart</h3>
+                <img src="../flowchart/fc-8.png"  width="200">
+                </div>
+            </div>
+            
+            <a href="../index.html" class="btn-back">← Back to Home</a>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Computer Practicals</p>
+    </footer>
+    
+    <script src="../script.js"></script>
+</body>
+</html>
+

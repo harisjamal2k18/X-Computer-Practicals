@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 9 - Fahrenheit to Celsius</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <main class="practical-page">
+        <div class="practical-content">
+            <h2 class="practical-title">Practical 9: Write a Program to Convert Temperature from Fahrenheit into Celsius</h2>
+<!--             
+            <div class="description-section">
+                <h3>Problem Statement</h3>
+                <p>Write a C++ program that takes a temperature value in Fahrenheit and converts it to Celsius using the formula: Celsius = (Fahrenheit - 32) × 5/9.</p>
+            </div> -->
+            
+            <div class="code-section">
+                <h3>Program</h3>
+                <div class="code-container">
+                    <pre>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    float fh, cel;
+
+    cout << "\n\n\n\t\t\t CONVERT TEMPERATURE FROM FAHRENHEIT TO CELSIUS \n";
+    cout << "\t\t\t================================================\n";
+
+    cout << "\t\t\t Enter the value in Fahrenheit : ";
+    cin >> fh;
+
+    cel = ((fh - 32.0) * 5.0) / 9.0; // Corrected the formula for Fahrenheit to Celsius conversion
+
+    cout << "\n\n\n\t\t\t The value in Fahrenheit is: " << fh << "\n\n";
+    cout << "\t\t\t The value in Celsius is: " << cel << "\n\n";
+
+    return 0;
+}
+</pre>
+                </div>
+                <div class="code-section">
+                    <h3>Output</h3>
+                <img src="../output/Pr-9.PNG"  width="500">
+                </div>
+                <div class="code-section">
+                    <h3>Flowchart</h3>
+                <img src="../flowchart/fc-9.png"  width="300">
+                </div>
+            </div>
+            
+            <a href="../index.html" class="btn-back">← Back to Home</a>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Computer Practicals</p>
+    </footer>
+    
+    <script src="../script.js"></script>
+</body>
+</html>
+
